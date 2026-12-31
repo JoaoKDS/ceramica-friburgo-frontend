@@ -10,9 +10,9 @@ Quem vai construir pode calcular a quantidade de peças por metro quadrado, comp
 
 | 1 · Página inicial | 2 · Catálogo |
 | :--- | :--- |
-| [![Página inicial com a apresentação da Cerâmica Friburgo e o botão Ver catálogo](docs/imagens/inicio.webp)](docs/imagens/inicio.webp) | [![Busca por produto, filtros por categoria, calculadora e controles de quantidade](docs/imagens/catalogo.webp)](docs/imagens/catalogo.webp) |
+| [![Página inicial com a apresentação da Cerâmica Friburgo e o botão Ver catálogo](inicio.webp)](inicio.webp) | [![Busca por produto, filtros por categoria, calculadora e controles de quantidade](catalogo.webp)](catalogo.webp) |
 | **3 · Pedido de orçamento** | **4 · Painel administrativo** |
-| [![Lista de itens com quantidades, dados para retirada e botão de envio pelo WhatsApp](docs/imagens/orcamento.webp)](docs/imagens/orcamento.webp) | [![Painel com busca, cadastro, edição e remoção de produtos](docs/imagens/painel.webp)](docs/imagens/painel.webp) |
+| [![Lista de itens com quantidades, dados para retirada e botão de envio pelo WhatsApp](orcamento.webp)](orcamento.webp) | [![Painel com busca, cadastro, edição e remoção de produtos](painel.webp)](painel.webp) |
 
 Clique nas imagens para ampliar.
 
